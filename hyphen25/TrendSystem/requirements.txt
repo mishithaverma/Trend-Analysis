@@ -1,0 +1,11 @@
+tensorflow==2.12.0
+torch==2.0.1
+econml==0.14.1
+transformers==4.31.0
+dice-ml==0.9
+pytorch-forecasting==1.0.0
+bayesian-optimization==1.4.3
+stellargraph==1.2.1
+fastapi==0.100.0
+onnxruntime==1.15.1
+plotly==5.16.1
